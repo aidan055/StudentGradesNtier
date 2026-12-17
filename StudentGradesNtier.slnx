@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StudentGrades.Business/StudentGrades.Business.csproj" />
+  <Project Path="StudentGrades.DataAccess/StudentGrades.DataAccess.csproj" />
+  <Project Path="StudentGrades.Entities/StudentGrades.Entities.csproj" />
+  <Project Path="StudentGrades.UI/StudentGrades.UI.csproj" />
+</Solution>
